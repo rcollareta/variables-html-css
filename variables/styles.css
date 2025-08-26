@@ -1,0 +1,27 @@
+:root {
+  --default: 5px;
+  --primary-color: rebeccapurple;
+}
+div {
+  padding: var(--default);
+  border: 1px solid var(--primary-color);
+}
+
+span {
+  background-color: 1px solid red;
+  padding: 2px;
+}
+
+.inicio~div {
+  color: green;
+}
+/* 
+(espacio) hijo lejano
+> hijo lejano
++hermano directo
+~hermano lejano 
+
+.inicio span:first-child{
+    color: green;
+} */
+
